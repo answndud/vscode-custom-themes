@@ -1,6 +1,6 @@
 # VS Code Custom Themes
 
-A collection of four VS Code color themes by MJY, designed for readable syntax highlighting and focused coding sessions across dark and light environments.
+A collection of five VS Code color themes by MJY, designed for readable syntax highlighting and focused coding sessions across dark and light environments.
 
 ## Themes
 
@@ -10,12 +10,17 @@ A collection of four VS Code color themes by MJY, designed for readable syntax h
 | **Black Night (MJY)** | Dark | `#242424` | Black Night UI with VS Code Dark Modern text and syntax colors |
 | **Black Night Modern (MJY)** | Dark | `#222222` | Black Night Modern syntax with soft mint strings, light gray variables, muted comments, and lavender type names |
 | **Blue Light (MJY)** | Light | `#FFFFFF` | A role-separated blue palette with cool mint-green comments, inspired by Ghostty Blue Light |
+| **Gray Light (MJY)** | Light | `#FDFDFD` | A high-contrast graphite syntax palette with soft blue-gray comments and docstrings |
 
-All four themes include semantic token colors and six-color bracket pair highlighting. They are suitable for JavaScript, TypeScript, Python, Java, and other languages supported by VS Code's syntax grammars.
+All five themes include semantic token colors and six-color bracket pair highlighting. They are suitable for JavaScript, TypeScript, Python, Java, and other languages supported by VS Code's syntax grammars.
 
 ### Blue Light (MJY) syntax palette
 
 `Blue Light (MJY)` preserves the light workbench and editor backgrounds while drawing syntax colors from the Ghostty `blue-light` palette. Deep navy anchors variables, royal blue marks keywords, and differentiated blue and blue-teal shades identify types, functions, properties, and strings. Comments and docstrings use the cool mint green `#4F8C78` to stand apart from code while staying subdued.
+
+### Gray Light (MJY) syntax palette
+
+`Gray Light (MJY)` keeps the light workbench and editor surfaces while using a grayscale graphite palette for syntax. Comments and docstrings share the muted blue-gray `#58758C` so they remain distinct from code while staying readable. Workbench accents and selections use neutral gray shades; error and success indicators retain their familiar status colors.
 
 ### Blue Night (MJY) visual system
 
@@ -84,6 +89,7 @@ Search for **VS Code Custom Themes** or **vscode-custom-themes** in the VS Code 
    - `Black Night (MJY)`
    - `Black Night Modern (MJY)`
    - `Blue Light (MJY)`
+   - `Gray Light (MJY)`
 
 You can also install a locally built package from a terminal:
 
@@ -96,7 +102,7 @@ code --install-extension vscode-custom-themes-*.vsix
 1. Clone this repository and open it in VS Code.
 2. Press `F5` to launch an Extension Development Host.
 3. Open **Preferences: Color Theme**.
-4. Select one of the four themes listed above.
+4. Select one of the five themes listed above.
 
 Theme definitions live in the `themes/` directory:
 
@@ -104,6 +110,7 @@ Theme definitions live in the `themes/` directory:
 - `themes/black-night.json` — Black Night (MJY)
 - `themes/black-night-modern.json` — Black Night Modern (MJY)
 - `themes/blue-light.json` — Blue Light (MJY)
+- `themes/gray-light.json` — Gray Light (MJY)
 
 For the personal local installation, keep the installed extension path linked to this repository instead of editing the installed copy:
 
