@@ -181,7 +181,7 @@
     {
       "scope": "emphasis",
       "settings": {
-        "fontStyle": "italic"
+        "fontStyle": ""
       }
     },
     {
@@ -211,7 +211,6 @@
     {
       "scope": [
         "constant.numeric",
-        "variable.other.enummember",
         "keyword.operator.plus.exponent",
         "keyword.operator.minus.exponent"
       ],
@@ -291,7 +290,7 @@
     {
       "scope": "markup.italic",
       "settings": {
-        "fontStyle": "italic",
+        "fontStyle": "",
         "foreground": "#C586C0"
       }
     },
@@ -478,12 +477,6 @@
       }
     },
     {
-      "scope": "keyword.control",
-      "settings": {
-        "foreground": "#9CDCFE"
-      }
-    },
-    {
       "scope": "keyword.operator",
       "settings": {
         "foreground": "#d4d4d4"
@@ -626,7 +619,6 @@
     {
       "name": "Control flow / Special keywords",
       "scope": [
-        "keyword.control",
         "source.cpp keyword.operator.new",
         "keyword.operator.delete",
         "keyword.other.using",
@@ -667,8 +659,7 @@
       "name": "Constants and enums",
       "scope": [
         "constant.other.caps.python",
-        "variable.other.constant",
-        "variable.other.enummember"
+        "variable.other.constant"
       ],
       "settings": {
         "foreground": "#F2F2F2"
@@ -763,6 +754,9 @@
   ],
   "semanticHighlighting": true,
   "semanticTokenColors": {
+    "*": {
+      "italic": false
+    },
     "comment": "#858C99",
     "parameter": "#85B6FF",
     "newOperator": "#C586C0",

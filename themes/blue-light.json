@@ -101,7 +101,6 @@
     "panel.border": "#E5E5E5",
     "panelInput.border": "#E5E5E5",
     "panelTitle.activeBorder": "#EDF5FA",
-    "panelTitle.activeBackground": "#F2F2F2",
     "panelTitle.activeForeground": "#000000",
     "panelTitle.inactiveForeground": "#66707D",
     "peekViewEditor.matchHighlightBackground": "#BB800966",
@@ -195,14 +194,20 @@
   },
   "tokenColors": [
     {
+      "scope": "emphasis",
+      "settings": {
+        "fontStyle": ""
+      }
+    },
+    {
       "name": "Comments",
       "scope": [
         "comment",
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#4F8C78",
-        "fontStyle": "italic"
+        "foreground": "#807F93",
+        "fontStyle": ""
       }
     },
     {
@@ -257,8 +262,8 @@
         "comment.line.documentation"
       ],
       "settings": {
-        "foreground": "#4F8C78",
-        "fontStyle": "italic"
+        "foreground": "#807F93",
+        "fontStyle": ""
       }
     },
     {
@@ -354,7 +359,7 @@
       ],
       "settings": {
         "foreground": "#4C75B5",
-        "fontStyle": "italic"
+        "fontStyle": ""
       }
     },
     {
@@ -500,9 +505,12 @@
   ],
   "semanticHighlighting": true,
   "semanticTokenColors": {
-    "comment": "#4F8C78",
+    "*": {
+      "italic": false
+    },
+    "comment": "#807F93",
     "string": "#244E78",
-    "string.documentation": "#4F8C78",
+    "string.documentation": "#807F93",
     "number": "#287D95",
     "keyword": "#244F99",
     "modifier": "#176A86",

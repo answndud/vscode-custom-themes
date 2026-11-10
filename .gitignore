@@ -1,3 +1,5 @@
+# Local macOS metadata
+.DS_Store
+
+# Local extension packages
 *.vsix
-node_modules/
-AGENTS.md

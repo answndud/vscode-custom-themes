@@ -136,7 +136,6 @@
     "panel.border": "#2B2B2B",
     "panelInput.border": "#2B2B2B",
     "panelTitle.activeForeground": "#CCCCCC",
-    "panelTitle.activeBackground": "#2D2D2E",
     "panelTitle.inactiveForeground": "#9D9D9D",
     "panelTitle.activeBorder": "#89DDFF",
     "statusBar.background": "#242424",
@@ -233,7 +232,7 @@
     {
       "scope": "emphasis",
       "settings": {
-        "fontStyle": "italic"
+        "fontStyle": ""
       }
     },
     {
@@ -263,7 +262,6 @@
     {
       "scope": [
         "constant.numeric",
-        "variable.other.enummember",
         "keyword.operator.plus.exponent",
         "keyword.operator.minus.exponent"
       ],
@@ -343,7 +341,7 @@
     {
       "scope": "markup.italic",
       "settings": {
-        "fontStyle": "italic",
+        "fontStyle": "",
         "foreground": "#C586C0"
       }
     },
@@ -528,12 +526,6 @@
       }
     },
     {
-      "scope": "keyword.control",
-      "settings": {
-        "foreground": "#569cd6"
-      }
-    },
-    {
       "scope": "keyword.operator",
       "settings": {
         "foreground": "#d4d4d4"
@@ -549,7 +541,6 @@
         "keyword.operator.typeid",
         "keyword.operator.alignas",
         "keyword.operator.instanceof",
-        "keyword.operator.logical.python",
         "keyword.operator.wordlike"
       ],
       "settings": {
@@ -682,7 +673,6 @@
     {
       "name": "Control flow / Special keywords",
       "scope": [
-        "keyword.control",
         "source.cpp keyword.operator.new",
         "keyword.operator.delete",
         "keyword.other.using",
@@ -698,7 +688,6 @@
       "name": "Python function and logical keywords",
       "scope": [
         "storage.type.function.python",
-        "keyword.operator.logical.python",
         "keyword.other.lambda.python"
       ],
       "settings": {
@@ -721,8 +710,7 @@
     {
       "name": "Constants and enums",
       "scope": [
-        "variable.other.constant",
-        "variable.other.enummember"
+        "variable.other.constant"
       ],
       "settings": {
         "foreground": "#F2F2F2"
@@ -817,6 +805,9 @@
   ],
   "semanticHighlighting": true,
   "semanticTokenColors": {
+    "*": {
+      "italic": false
+    },
     "comment": "#707887",
     "newOperator": "#C586C0",
     "stringLiteral": "#86D9A8",
