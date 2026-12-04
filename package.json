@@ -21,11 +21,6 @@
         "path": "./themes/black-night.json"
       },
       {
-        "label": "Black Night Modern (MJY)",
-        "uiTheme": "vs-dark",
-        "path": "./themes/black-night-modern.json"
-      },
-      {
         "label": "Blue Light (MJY)",
         "uiTheme": "vs",
         "path": "./themes/blue-light.json"
@@ -34,6 +29,11 @@
         "label": "Gray Light (MJY)",
         "uiTheme": "vs",
         "path": "./themes/gray-light.json"
+      },
+      {
+        "label": "Gray Night (MJY)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gray-night.json"
       }
     ]
   }

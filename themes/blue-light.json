@@ -143,11 +143,11 @@
     "statusBarItem.remoteForeground": "#FFFFFF",
     "tab.activeBackground": "#F2F2F2",
     "tab.activeBorder": "#F8F8F8",
-    "tab.activeBorderTop": "#EDF5FA",
+    "tab.activeBorderTop": "#005FB8",
     "tab.activeForeground": "#000000",
     "tab.selectedBackground": "#F2F2F2",
     "tab.selectedForeground": "#000000",
-    "tab.selectedBorderTop": "#EDF5FA",
+    "tab.selectedBorderTop": "#005FB8",
     "tab.border": "#E5E5E5",
     "tab.hoverBackground": "#FAFAFA",
     "tab.inactiveBackground": "#FDFDFD",
@@ -190,7 +190,24 @@
     "modernActivityBar.activeForeground": "#000000",
     "modernActivityBar.hoverForeground": "#000000",
     "modernActivityBarItem.activeBackground": "#F2F2F2",
-    "modernActivityBarItem.hoverBackground": "#FAFAFA"
+    "modernActivityBarItem.hoverBackground": "#FAFAFA",
+    "terminal.ansiBlack": "#182638",
+    "terminal.ansiBrightBlack": "#677587",
+    "terminal.ansiRed": "#3A47A8",
+    "terminal.ansiBrightRed": "#4A57C0",
+    "terminal.ansiGreen": "#1B568F",
+    "terminal.ansiBrightGreen": "#2468A8",
+    "terminal.ansiYellow": "#466088",
+    "terminal.ansiBrightYellow": "#56709A",
+    "terminal.ansiBlue": "#1F5BC4",
+    "terminal.ansiBrightBlue": "#2F6DDA",
+    "terminal.ansiMagenta": "#5B4FB0",
+    "terminal.ansiBrightMagenta": "#6C61C4",
+    "terminal.ansiCyan": "#3574AE",
+    "terminal.ansiBrightCyan": "#4479AE",
+    "terminal.ansiWhite": "#52677D",
+    "terminal.ansiBrightWhite": "#26364B",
+    "terminal.selectionBackground": "#C9DDF2"
   },
   "tokenColors": [
     {
@@ -281,7 +298,7 @@
       "scope": [
         "entity.name.function",
         "support.function",
-        "meta.function-call"
+        "meta.function-call.generic.python"
       ],
       "settings": {
         "foreground": "#346697"
@@ -380,7 +397,7 @@
         "invalid.illegal"
       ],
       "settings": {
-        "foreground": "#182638",
+        "foreground": "#B0475E",
         "fontStyle": "underline"
       }
     },
@@ -449,6 +466,32 @@
       ],
       "settings": {
         "foreground": "#3D6D91"
+      }
+    },
+    {
+      "name": "Declaration keywords",
+      "scope": [
+        "storage.type.function",
+        "storage.type.function.python",
+        "storage.type.class",
+        "storage.type.class.python",
+        "storage.type.function.arrow",
+        "storage.type.js",
+        "storage.type.ts",
+        "storage.type.type.ts",
+        "storage.type.interface",
+        "storage.type.enum",
+        "storage.type.namespace",
+        "keyword.other.fn.rust",
+        "keyword.function.go",
+        "keyword.type.go",
+        "keyword.var.go",
+        "keyword.const.go",
+        "storage.type.rust",
+        "keyword.other.rust"
+      ],
+      "settings": {
+        "foreground": "#244F99"
       }
     },
     {
