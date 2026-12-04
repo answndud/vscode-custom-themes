@@ -174,7 +174,7 @@
     "gitDecoration.modifiedResourceForeground": "#7CC4D4",
     "gitDecoration.deletedResourceForeground": "#FF7A9E",
     "gitDecoration.untrackedResourceForeground": "#9FD3DE",
-    "gitDecoration.conflictingResourceForeground": "#B79CFF",
+    "gitDecoration.conflictingResourceForeground": "#FFD580",
     "debugToolBar.background": "#242424",
     "debugExceptionWidget.background": "#4D2638",
     "debugExceptionWidget.border": "#FF7A9E",
@@ -210,7 +210,7 @@
     "charts.blue": "#7CC4D4",
     "charts.green": "#A6E3A1",
     "charts.yellow": "#FFD580",
-    "charts.purple": "#C8B4FF",
+    "charts.purple": "#86D9C0",
     "charts.foreground": "#CCCCCC",
     "icon.foreground": "#CCCCCC",
     "testing.iconPassed": "#A6E3A1",
@@ -451,7 +451,7 @@
         "punctuation.definition.attribute.rust"
       ],
       "settings": {
-        "foreground": "#A7A3C2"
+        "foreground": "#78B5A3"
       }
     },
     {
@@ -599,7 +599,7 @@
         "support.constant"
       ],
       "settings": {
-        "foreground": "#B3AECB"
+        "foreground": "#86D9C0"
       }
     },
     {
@@ -620,7 +620,7 @@
         "meta.preprocessor.numeric"
       ],
       "settings": {
-        "foreground": "#B3AECB"
+        "foreground": "#86D9C0"
       }
     },
     {
@@ -885,9 +885,9 @@
     "string": "#A6A6A6",
     "stringLiteral": "#A6A6A6",
     "string.documentation": "#6B6B6B",
-    "number": "#B3AECB",
-    "numberLiteral": "#B3AECB",
-    "boolean": "#B3AECB",
+    "number": "#86D9C0",
+    "numberLiteral": "#86D9C0",
+    "boolean": "#86D9C0",
     "regexp": "#7CC4D4",
     "keyword": "#7CC4D4",
     "modifier": "#9CC9D3",
@@ -899,10 +899,10 @@
     "function": "#F0F0F0",
     "method": "#F0F0F0",
     "builtinFunction": "#F0F0F0",
-    "macro": "#A7A3C2",
-    "decorator": "#A7A3C2",
-    "annotation": "#A7A3C2",
-    "attribute": "#A7A3C2",
+    "macro": "#78B5A3",
+    "decorator": "#78B5A3",
+    "annotation": "#78B5A3",
+    "attribute": "#78B5A3",
     "class": "#B5D6DE",
     "struct": "#B5D6DE",
     "interface": "#B5D6DE",
@@ -920,10 +920,10 @@
     "parameter": "#CFCFCF",
     "property": "#BDBDBD",
     "label": "#BDBDBD",
-    "enumMember": "#B3AECB",
-    "variable.constant": "#B3AECB",
-    "variable.static.readonly": "#B3AECB",
-    "property.static.readonly": "#B3AECB",
+    "enumMember": "#86D9C0",
+    "variable.constant": "#86D9C0",
+    "variable.static.readonly": "#86D9C0",
+    "property.static.readonly": "#86D9C0",
     "customLiteral": "#F0F0F0",
     "formatSpecifier": "#7CC4D4",
     "escapeSequence": "#7CC4D4"
