@@ -223,7 +223,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#807F93",
+        "foreground": "#7F858D",
         "fontStyle": ""
       }
     },
@@ -267,7 +267,7 @@
         "string.template"
       ],
       "settings": {
-        "foreground": "#244E78"
+        "foreground": "#465463"
       }
     },
     {
@@ -279,7 +279,7 @@
         "comment.line.documentation"
       ],
       "settings": {
-        "foreground": "#807F93",
+        "foreground": "#7F858D",
         "fontStyle": ""
       }
     },
@@ -301,7 +301,7 @@
         "meta.function-call.generic.python"
       ],
       "settings": {
-        "foreground": "#346697"
+        "foreground": "#3D6488"
       }
     },
     {
@@ -345,7 +345,7 @@
         "support.variable"
       ],
       "settings": {
-        "foreground": "#182638"
+        "foreground": "#343943"
       }
     },
     {
@@ -355,7 +355,7 @@
         "punctuation"
       ],
       "settings": {
-        "foreground": "#3D536B"
+        "foreground": "#6B7280"
       }
     },
     {
@@ -511,7 +511,7 @@
         "variable.other.member"
       ],
       "settings": {
-        "foreground": "#3D6D91"
+        "foreground": "#4B5C6D"
       }
     },
     {
@@ -551,29 +551,29 @@
     "*": {
       "italic": false
     },
-    "comment": "#807F93",
-    "string": "#244E78",
-    "string.documentation": "#807F93",
+    "comment": "#7F858D",
+    "string": "#465463",
+    "string.documentation": "#7F858D",
     "number": "#287D95",
     "keyword": "#244F99",
     "modifier": "#176A86",
-    "operator": "#3D536B",
-    "function": "#346697",
-    "method": "#427A9C",
+    "operator": "#6B7280",
+    "function": "#3D6488",
+    "method": "#4A7590",
     "class": "#4C75B5",
     "interface": "#4C75B5",
     "enum": "#385DA6",
     "type": "#4C75B5",
     "typeParameter": "#3D6D91",
-    "parameter": "#315F82",
-    "variable": "#182638",
-    "property": "#3D6D91",
+    "parameter": "#3B4350",
+    "variable": "#343943",
+    "property": "#4B5C6D",
     "enumMember": "#287D95",
     "boolean": "#4C75B5",
     "null": "#4C75B5",
-    "namespace": "#3D6D91",
+    "namespace": "#4B5C6D",
     "decorator": "#287D95",
-    "label": "#3D536B",
+    "label": "#6B7280",
     "regexp": "#176A86"
   }
 }
