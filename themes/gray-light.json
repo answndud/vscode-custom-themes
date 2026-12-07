@@ -213,7 +213,7 @@
     "gitDecoration.modifiedResourceForeground": "#1C6E80",
     "gitDecoration.deletedResourceForeground": "#B0475E",
     "gitDecoration.untrackedResourceForeground": "#2F7F91",
-    "gitDecoration.conflictingResourceForeground": "#6A6491",
+    "gitDecoration.conflictingResourceForeground": "#4B6479",
     "list.errorForeground": "#B0475E",
     "list.warningForeground": "#9A6B1F",
     "minimap.selectionHighlight": "#1C6E8040",
@@ -474,7 +474,7 @@
         "punctuation.definition.attribute.rust"
       ],
       "settings": {
-        "foreground": "#77739A"
+        "foreground": "#64798C"
       }
     },
     {
@@ -622,7 +622,7 @@
         "support.constant"
       ],
       "settings": {
-        "foreground": "#6A6491"
+        "foreground": "#4B6479"
       }
     },
     {
@@ -643,7 +643,7 @@
         "meta.preprocessor.numeric"
       ],
       "settings": {
-        "foreground": "#6A6491"
+        "foreground": "#4B6479"
       }
     },
     {
@@ -863,7 +863,7 @@
         "punctuation.definition.inserted"
       ],
       "settings": {
-        "foreground": "#6A6491"
+        "foreground": "#4E7F5F"
       }
     },
     {
@@ -908,9 +908,9 @@
     "string": "#626262",
     "stringLiteral": "#626262",
     "string.documentation": "#8C8C8C",
-    "number": "#6A6491",
-    "numberLiteral": "#6A6491",
-    "boolean": "#6A6491",
+    "number": "#4B6479",
+    "numberLiteral": "#4B6479",
+    "boolean": "#4B6479",
     "regexp": "#1C6E80",
     "keyword": {
       "foreground": "#1C6E80",
@@ -925,10 +925,10 @@
     "function": "#161616",
     "method": "#161616",
     "builtinFunction": "#161616",
-    "macro": "#77739A",
-    "decorator": "#77739A",
-    "annotation": "#77739A",
-    "attribute": "#77739A",
+    "macro": "#64798C",
+    "decorator": "#64798C",
+    "annotation": "#64798C",
+    "attribute": "#64798C",
     "class": "#2F7F91",
     "struct": "#2F7F91",
     "interface": "#2F7F91",
@@ -946,10 +946,10 @@
     "parameter": "#3D3D3D",
     "property": "#4E4E4E",
     "label": "#4E4E4E",
-    "enumMember": "#6A6491",
-    "variable.constant": "#6A6491",
-    "variable.static.readonly": "#6A6491",
-    "property.static.readonly": "#6A6491",
+    "enumMember": "#4B6479",
+    "variable.constant": "#4B6479",
+    "variable.static.readonly": "#4B6479",
+    "property.static.readonly": "#4B6479",
     "customLiteral": "#161616",
     "formatSpecifier": "#1C6E80",
     "escapeSequence": "#1C6E80"
