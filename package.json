@@ -31,9 +31,9 @@
         "path": "./themes/blue-light.json"
       },
       {
-        "label": "Gray Light (MJY)",
+        "label": "Green Light (MJY)",
         "uiTheme": "vs",
-        "path": "./themes/gray-light.json"
+        "path": "./themes/green-light.json"
       },
       {
         "label": "Bloom Light (MJY)",
