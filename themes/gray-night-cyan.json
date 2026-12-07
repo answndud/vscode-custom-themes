@@ -1,6 +1,6 @@
 {
   "$schema": "vscode://schemas/color-theme",
-  "name": "Black Night (MJY)",
+  "name": "Gray Night - Cyan (MJY)",
   "colors": {
     "focusBorder": "#7CC4D4",
     "foreground": "#CCCCCC",
@@ -451,7 +451,7 @@
         "punctuation.definition.attribute.rust"
       ],
       "settings": {
-        "foreground": "#78B5A3"
+        "foreground": "#9CC9D3"
       }
     },
     {
@@ -599,7 +599,7 @@
         "support.constant"
       ],
       "settings": {
-        "foreground": "#86D9C0"
+        "foreground": "#7CC4D4"
       }
     },
     {
@@ -620,7 +620,7 @@
         "meta.preprocessor.numeric"
       ],
       "settings": {
-        "foreground": "#86D9C0"
+        "foreground": "#7CC4D4"
       }
     },
     {
@@ -639,7 +639,7 @@
         "string.quoted.single.char"
       ],
       "settings": {
-        "foreground": "#A6A6A6"
+        "foreground": "#C0C0C0"
       }
     },
     {
@@ -882,12 +882,12 @@
       "italic": false
     },
     "comment": "#626262",
-    "string": "#A6A6A6",
-    "stringLiteral": "#A6A6A6",
+    "string": "#C0C0C0",
+    "stringLiteral": "#C0C0C0",
     "string.documentation": "#6B6B6B",
-    "number": "#86D9C0",
-    "numberLiteral": "#86D9C0",
-    "boolean": "#86D9C0",
+    "number": "#7CC4D4",
+    "numberLiteral": "#7CC4D4",
+    "boolean": "#7CC4D4",
     "regexp": "#7CC4D4",
     "keyword": "#7CC4D4",
     "modifier": "#9CC9D3",
@@ -899,10 +899,10 @@
     "function": "#F0F0F0",
     "method": "#F0F0F0",
     "builtinFunction": "#F0F0F0",
-    "macro": "#78B5A3",
-    "decorator": "#78B5A3",
-    "annotation": "#78B5A3",
-    "attribute": "#78B5A3",
+    "macro": "#9CC9D3",
+    "decorator": "#9CC9D3",
+    "annotation": "#9CC9D3",
+    "attribute": "#9CC9D3",
     "class": "#B5D6DE",
     "struct": "#B5D6DE",
     "interface": "#B5D6DE",
@@ -920,10 +920,10 @@
     "parameter": "#CFCFCF",
     "property": "#BDBDBD",
     "label": "#BDBDBD",
-    "enumMember": "#86D9C0",
-    "variable.constant": "#86D9C0",
-    "variable.static.readonly": "#86D9C0",
-    "property.static.readonly": "#86D9C0",
+    "enumMember": "#7CC4D4",
+    "variable.constant": "#7CC4D4",
+    "variable.static.readonly": "#7CC4D4",
+    "property.static.readonly": "#7CC4D4",
     "customLiteral": "#F0F0F0",
     "formatSpecifier": "#7CC4D4",
     "escapeSequence": "#7CC4D4"

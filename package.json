@@ -1,7 +1,7 @@
 {
   "name": "vscode-custom-themes",
   "displayName": "VS Code Custom Themes",
-  "description": "A collection of five VS Code color themes by MJY for dark and light coding environments.",
+  "description": "A collection of six VS Code color themes by MJY for dark and light coding environments.",
   "version": "0.4.3",
   "publisher": "mjy",
   "license": "MIT",
@@ -16,9 +16,14 @@
         "path": "./themes/blue-night.json"
       },
       {
-        "label": "Black Night (MJY)",
+        "label": "Gray Night - Cyan (MJY)",
         "uiTheme": "vs-dark",
-        "path": "./themes/black-night.json"
+        "path": "./themes/gray-night-cyan.json"
+      },
+      {
+        "label": "Gray Night - Mint (MJY)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gray-night-mint.json"
       },
       {
         "label": "Blue Light (MJY)",

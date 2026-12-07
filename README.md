@@ -1,16 +1,17 @@
-# VS Code Custom Themes
+# VS Code 커스텀 테마
 
-Personal collection of five VS Code color themes. The repository is the source of truth and is linked directly into the local VS Code extensions folder.
+개인적으로 사용하는 VS Code 컬러 테마 6종입니다. 이 저장소가 원본이며 로컬 VS Code 확장 폴더에 심볼릭 링크로 연결되어 있습니다.
 
-| Theme | Type | Editor background | Palette |
+| 테마 | 유형 | 에디터 배경 | 색상 구성 |
 | --- | --- | --- | --- |
-| **Blue Night (MJY)** | Dark | `#242424` | Cool gray syntax and UI with an azure accent and periwinkle-gray literals, in the editor and terminal |
-| **Black Night (MJY)** | Dark | `#242424` | Neutral monochrome with a cyan accent and lavender-gray literals; monochrome + cyan terminal |
-| **Blue Light (MJY)** | Light | `#FFFFFF` | Blue roles with muted lavender-gray comments |
-| **Gray Light (MJY)** | Light | `#FDFDFD` | Neutral gray scale with bold deep-cyan keywords and lavender-gray literals; matching UI and terminal |
-| **Gray Night (MJY)** | Dark | `#242424` | Pure monochrome syntax, UI, and terminal; keywords set apart by bold weight |
+| **Blue Night (MJY)** | 다크 | `#242424` | 차가운 회색 구문과 UI에 하늘색 강조 및 연보라 회색 리터럴을 사용하며, 터미널에도 같은 색상을 적용 |
+| **Gray Night - Cyan (MJY)** | 다크 | `#242424` | 중립적인 회색 구문에 시안 강조 |
+| **Gray Night - Mint (MJY)** | 다크 | `#242424` | 중립적인 회색 구문에 민트 그린 강조 |
+| **Blue Light (MJY)** | 라이트 | `#FFFFFF` | 파란색을 기본으로 차분한 연보라 회색 주석 사용 |
+| **Gray Light (MJY)** | 라이트 | `#FDFDFD` | 중립적인 회색 계열에 굵은 진한 시안 키워드와 연보라 회색 리터럴을 사용하며, UI와 터미널에도 같은 색상 적용 |
+| **Gray Night (MJY)** | 다크 | `#242424` | 구문, UI, 터미널에 순수한 무채색을 사용하고 키워드는 굵기로 구분 |
 
-Theme definitions live in `themes/`. After changing a theme, run **Developer: Reload Window** in VS Code. The local extension directory should remain symlinked to this repository:
+테마 정의는 `themes/`에 있습니다. 테마를 변경한 후 VS Code에서 **Developer: Reload Window**를 실행하세요. 로컬 확장 디렉터리는 이 저장소에 심볼릭 링크로 연결된 상태를 유지해야 합니다.
 
 ```sh
 ln -sfn "$(pwd)" "$HOME/.vscode/extensions/mjy.vscode-custom-themes-0.4.3"
