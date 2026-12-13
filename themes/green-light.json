@@ -897,6 +897,17 @@
         "foreground": "#B0475E",
         "fontStyle": "underline"
       }
+    },
+    {
+      "name": "ALL_CAPS names (match semantic variable)",
+      "scope": [
+        "constant.other.caps",
+        "constant.other.caps.python",
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "#252C2A"
+      }
     }
   ],
   "semanticHighlighting": true,

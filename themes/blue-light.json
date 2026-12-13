@@ -544,6 +544,58 @@
       "settings": {
         "foreground": "#07769B"
       }
+    },
+    {
+      "name": "Parameters (match semantic parameter)",
+      "scope": [
+        "variable.parameter",
+        "variable.parameter.function",
+        "variable.parameter.function.language.python",
+        "variable.parameter.function-call.python",
+        "variable.parameter.java",
+        "meta.function.parameters variable",
+        "variable.language.special.self.python",
+        "variable.language.special.cls.python",
+        "variable.parameter.function.language.special.self.python",
+        "variable.parameter.function.language.special.cls.python"
+      ],
+      "settings": {
+        "foreground": "#3B4256"
+      }
+    },
+    {
+      "name": "Namespaces and packages (match semantic namespace)",
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.type.namespace",
+        "entity.name.type.module",
+        "storage.modifier.package.java",
+        "storage.modifier.import.java"
+      ],
+      "settings": {
+        "foreground": "#3F5068"
+      }
+    },
+    {
+      "name": "ALL_CAPS names (match semantic variable)",
+      "scope": [
+        "constant.other.caps",
+        "constant.other.caps.python",
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "#2D313A"
+      }
+    },
+    {
+      "name": "Enum members (match semantic enumMember)",
+      "scope": [
+        "variable.other.enummember",
+        "constant.other.enum"
+      ],
+      "settings": {
+        "foreground": "#07769B"
+      }
     }
   ],
   "semanticHighlighting": true,
@@ -566,6 +618,9 @@
     "type": "#5A45A8",
     "typeParameter": "#5A45A8",
     "parameter": "#3B4256",
+    "selfParameter": "#3B4256",
+    "clsParameter": "#3B4256",
+    "annotation": "#07769B",
     "variable": "#2D313A",
     "property": "#3F5068",
     "enumMember": "#07769B",
