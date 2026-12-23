@@ -253,7 +253,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#5C6169",
+        "foreground": "#71767E",
         "fontStyle": ""
       }
     },
@@ -309,7 +309,7 @@
         "comment.line.documentation"
       ],
       "settings": {
-        "foreground": "#5C6169",
+        "foreground": "#71767E",
         "fontStyle": ""
       }
     },
@@ -633,9 +633,9 @@
     "*": {
       "italic": false
     },
-    "comment": "#5C6169",
+    "comment": "#71767E",
     "string": "#1B4E6E",
-    "string.documentation": "#5C6169",
+    "string.documentation": "#71767E",
     "number": "#056480",
     "keyword": "#1838A0",
     "modifier": "#1838A0",

@@ -223,7 +223,7 @@
     "testing.iconErrored": "#9A6B1F",
     "terminal.selectionBackground": "#D7D9DC",
     "terminal.ansiBlack": "#2B2B2B",
-    "terminal.ansiRed": "#111111",
+    "terminal.ansiRed": "#B0475E",
     "terminal.ansiGreen": "#02624E",
     "terminal.ansiYellow": "#5C5C5C",
     "terminal.ansiBlue": "#0F5C80",
@@ -231,7 +231,7 @@
     "terminal.ansiCyan": "#01666E",
     "terminal.ansiWhite": "#636363",
     "terminal.ansiBrightBlack": "#6E6E6E",
-    "terminal.ansiBrightRed": "#000000",
+    "terminal.ansiBrightRed": "#BE4F69",
     "terminal.ansiBrightGreen": "#11705A",
     "terminal.ansiBrightYellow": "#555555",
     "terminal.ansiBrightBlue": "#20688D",
@@ -277,7 +277,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#5A615F",
+        "foreground": "#6F7674",
         "fontStyle": ""
       }
     },
@@ -296,7 +296,7 @@
         "string.quoted.docstring punctuation.definition.string"
       ],
       "settings": {
-        "foreground": "#5A615F",
+        "foreground": "#6F7674",
         "fontStyle": ""
       }
     },
@@ -312,7 +312,7 @@
         "comment.block.documentation keyword"
       ],
       "settings": {
-        "foreground": "#4E5754",
+        "foreground": "#5B6461",
         "fontStyle": ""
       }
     },
@@ -915,10 +915,10 @@
     "*": {
       "italic": false
     },
-    "comment": "#5A615F",
+    "comment": "#6F7674",
     "string": "#434E4A",
     "stringLiteral": "#434E4A",
-    "string.documentation": "#5A615F",
+    "string.documentation": "#6F7674",
     "number": "#274A79",
     "numberLiteral": "#274A79",
     "boolean": "#274A79",

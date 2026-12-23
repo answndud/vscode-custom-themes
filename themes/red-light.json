@@ -277,7 +277,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#675D64",
+        "foreground": "#7D737A",
         "fontStyle": ""
       }
     },
@@ -296,7 +296,7 @@
         "string.quoted.docstring punctuation.definition.string"
       ],
       "settings": {
-        "foreground": "#675D64",
+        "foreground": "#7D737A",
         "fontStyle": ""
       }
     },
@@ -312,7 +312,7 @@
         "comment.block.documentation keyword"
       ],
       "settings": {
-        "foreground": "#574B53",
+        "foreground": "#665A62",
         "fontStyle": ""
       }
     },
@@ -915,10 +915,10 @@
     "*": {
       "italic": false
     },
-    "comment": "#675D64",
+    "comment": "#7D737A",
     "string": "#643B33",
     "stringLiteral": "#643B33",
-    "string.documentation": "#675D64",
+    "string.documentation": "#7D737A",
     "number": "#84440A",
     "numberLiteral": "#84440A",
     "boolean": "#84440A",
