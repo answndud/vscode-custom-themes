@@ -25,15 +25,15 @@
     "chat.editedFileForeground": "#895503",
     "checkbox.background": "#F8F8F8",
     "checkbox.border": "#CECECE",
-    "descriptionForeground": "#737C89",
+    "descriptionForeground": "#626A77",
     "dropdown.background": "#FDFDFD",
     "dropdown.border": "#CECECE",
     "dropdown.foreground": "#3B3B3B",
     "dropdown.listBackground": "#FDFDFD",
     "editor.background": "#FDFDFD",
     "editor.foreground": "#252C2A",
-    "editorCodeLens.foreground": "#737C89",
-    "editorInlayHint.foreground": "#737C89",
+    "editorCodeLens.foreground": "#626A77",
+    "editorInlayHint.foreground": "#626A77",
     "editorInlayHint.background": "#00000000",
     "editorWhitespace.foreground": "#C7CDD4",
     "editor.lineHighlightBackground": "#F8FAFC",
@@ -63,7 +63,7 @@
     "editorBracketHighlight.foreground5": "#161616",
     "editorBracketHighlight.foreground6": "#025961",
     "editorLineNumber.activeForeground": "#555D68",
-    "editorLineNumber.foreground": "#737C89",
+    "editorLineNumber.foreground": "#626A77",
     "editorOverviewRuler.border": "#E5E5E5",
     "editorSuggestWidget.background": "#FDFDFD",
     "editorWidget.background": "#FDFDFD",
@@ -277,7 +277,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#676E6C",
+        "foreground": "#5A615F",
         "fontStyle": ""
       }
     },
@@ -296,7 +296,7 @@
         "string.quoted.docstring punctuation.definition.string"
       ],
       "settings": {
-        "foreground": "#676E6C",
+        "foreground": "#5A615F",
         "fontStyle": ""
       }
     },
@@ -312,7 +312,7 @@
         "comment.block.documentation keyword"
       ],
       "settings": {
-        "foreground": "#5B6461",
+        "foreground": "#4E5754",
         "fontStyle": ""
       }
     },
@@ -915,10 +915,10 @@
     "*": {
       "italic": false
     },
-    "comment": "#676E6C",
+    "comment": "#5A615F",
     "string": "#434E4A",
     "stringLiteral": "#434E4A",
-    "string.documentation": "#676E6C",
+    "string.documentation": "#5A615F",
     "number": "#274A79",
     "numberLiteral": "#274A79",
     "boolean": "#274A79",
