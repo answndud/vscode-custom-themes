@@ -41,9 +41,9 @@
         "path": "./themes/red-light.json"
       },
       {
-        "label": "GitHub Light (MJY)",
+        "label": "Light Modern (MJY)",
         "uiTheme": "vs",
-        "path": "./themes/github-light.json"
+        "path": "./themes/light-modern.json"
       },
       {
         "label": "Gray Night (MJY)",
