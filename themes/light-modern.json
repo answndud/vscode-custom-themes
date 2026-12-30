@@ -776,13 +776,153 @@
       "settings": {
         "foreground": "#000000"
       }
+    },
+    {
+      "name": "Plain names",
+      "scope": [
+        "source.python",
+        "source.java",
+        "variable.language.special.self.python",
+        "variable.language.special.cls.python"
+      ],
+      "settings": {
+        "foreground": "#001080"
+      }
+    },
+    {
+      "name": "Punctuation next to plain names",
+      "scope": [
+        "source.python punctuation.separator",
+        "source.python punctuation.terminator",
+        "source.python punctuation.parenthesis",
+        "source.python punctuation.bracket",
+        "source.python punctuation.section",
+        "source.python punctuation.accessor",
+        "source.python punctuation.definition.list",
+        "source.python punctuation.definition.dict",
+        "source.python punctuation.definition.tuple",
+        "source.python punctuation.definition.arguments",
+        "source.python punctuation.definition.parameters",
+        "source.python punctuation.definition.subscript",
+        "source.python punctuation.definition.inheritance",
+        "source.java punctuation.separator",
+        "source.java punctuation.terminator",
+        "source.java punctuation.parenthesis",
+        "source.java punctuation.bracket",
+        "source.java punctuation.section",
+        "source.java punctuation.accessor",
+        "source.java punctuation.definition.list",
+        "source.java punctuation.definition.dict",
+        "source.java punctuation.definition.tuple",
+        "source.java punctuation.definition.arguments",
+        "source.java punctuation.definition.parameters",
+        "source.java punctuation.definition.subscript",
+        "source.java punctuation.definition.inheritance",
+        "source.java punctuation.definition.annotation"
+      ],
+      "settings": {
+        "foreground": "#3B3B3B"
+      }
+    },
+    {
+      "name": "Python calls",
+      "scope": [
+        "meta.function-call.generic.python"
+      ],
+      "settings": {
+        "foreground": "#795E26"
+      }
+    },
+    {
+      "name": "Upper-case constants",
+      "scope": [
+        "constant.other.caps"
+      ],
+      "settings": {
+        "foreground": "#0070C1"
+      }
+    },
+    {
+      "name": "Properties",
+      "scope": [
+        "variable.object.property",
+        "variable.other.object.property",
+        "variable.other.property",
+        "support.variable.property",
+        "meta.attribute.python"
+      ],
+      "settings": {
+        "foreground": "#001080"
+      }
+    },
+    {
+      "name": "Java fields",
+      "scope": [
+        "meta.class.body.java variable.other.definition.java"
+      ],
+      "settings": {
+        "foreground": "#001080"
+      }
+    },
+    {
+      "name": "Java local variables",
+      "scope": [
+        "meta.method.body.java variable.other.definition.java"
+      ],
+      "settings": {
+        "foreground": "#001080"
+      }
+    },
+    {
+      "name": "Inherited and constructed types",
+      "scope": [
+        "entity.other.inherited-class",
+        "new.expr entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#267F99"
+      }
+    },
+    {
+      "name": "Calls inside constructor arguments",
+      "scope": [
+        "new.expr meta.arrow entity.name.function",
+        "new.expr meta.block entity.name.function",
+        "new.expr meta.function.expression entity.name.function",
+        "new.expr meta.objectliteral entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#795E26"
+      }
+    },
+    {
+      "name": "Java generic arguments",
+      "scope": [
+        "storage.type.generic.java"
+      ],
+      "settings": {
+        "foreground": "#267F99"
+      }
+    },
+    {
+      "name": "Methods",
+      "scope": [
+        "entity.name.function.java",
+        "meta.definition.method entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#795E26"
+      }
+    },
+    {
+      "name": "Java enum constants",
+      "scope": [
+        "constant.other.enum.java"
+      ],
+      "settings": {
+        "foreground": "#0070C1"
+      }
     }
   ],
-  "semanticHighlighting": true,
-  "semanticTokenColors": {
-    "newOperator": "#AF00DB",
-    "stringLiteral": "#a31515",
-    "customLiteral": "#795E26",
-    "numberLiteral": "#098658"
-  }
+  "semanticHighlighting": false
 }

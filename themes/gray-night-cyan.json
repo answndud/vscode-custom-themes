@@ -885,58 +885,89 @@
       "settings": {
         "foreground": "#E2E2E2"
       }
+    },
+    {
+      "name": "Properties",
+      "scope": [
+        "variable.object.property",
+        "variable.other.object.property",
+        "variable.other.property",
+        "support.variable.property",
+        "variable.other.constant.property",
+        "meta.attribute.python"
+      ],
+      "settings": {
+        "foreground": "#BDBDBD"
+      }
+    },
+    {
+      "name": "Java fields",
+      "scope": [
+        "meta.class.body.java variable.other.definition.java"
+      ],
+      "settings": {
+        "foreground": "#BDBDBD"
+      }
+    },
+    {
+      "name": "Java local variables",
+      "scope": [
+        "meta.method.body.java variable.other.definition.java"
+      ],
+      "settings": {
+        "foreground": "#E2E2E2"
+      }
+    },
+    {
+      "name": "Inherited and constructed types",
+      "scope": [
+        "entity.other.inherited-class",
+        "new.expr entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#B5D6DE"
+      }
+    },
+    {
+      "name": "Calls inside constructor arguments",
+      "scope": [
+        "new.expr meta.arrow entity.name.function",
+        "new.expr meta.block entity.name.function",
+        "new.expr meta.function.expression entity.name.function",
+        "new.expr meta.objectliteral entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#F0F0F0"
+      }
+    },
+    {
+      "name": "Java generic arguments",
+      "scope": [
+        "storage.type.generic.java"
+      ],
+      "settings": {
+        "foreground": "#B5D6DE"
+      }
+    },
+    {
+      "name": "Methods",
+      "scope": [
+        "entity.name.function.java",
+        "meta.definition.method entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#F0F0F0"
+      }
+    },
+    {
+      "name": "Java enum constants",
+      "scope": [
+        "constant.other.enum.java"
+      ],
+      "settings": {
+        "foreground": "#7CC4D4"
+      }
     }
   ],
-  "semanticHighlighting": true,
-  "semanticTokenColors": {
-    "*": {
-      "italic": false
-    },
-    "comment": "#626262",
-    "string": "#C0C0C0",
-    "stringLiteral": "#C0C0C0",
-    "string.documentation": "#6B6B6B",
-    "number": "#7CC4D4",
-    "numberLiteral": "#7CC4D4",
-    "boolean": "#7CC4D4",
-    "regexp": "#7CC4D4",
-    "keyword": "#7CC4D4",
-    "modifier": "#9CC9D3",
-    "selfKeyword": "#9CC9D3",
-    "selfParameter": "#9CC9D3",
-    "clsParameter": "#9CC9D3",
-    "operator": "#8E8E8E",
-    "newOperator": "#7CC4D4",
-    "function": "#F0F0F0",
-    "method": "#F0F0F0",
-    "builtinFunction": "#F0F0F0",
-    "macro": "#9CC9D3",
-    "decorator": "#9CC9D3",
-    "annotation": "#9CC9D3",
-    "attribute": "#9CC9D3",
-    "class": "#B5D6DE",
-    "struct": "#B5D6DE",
-    "interface": "#B5D6DE",
-    "enum": "#B5D6DE",
-    "type": "#B5D6DE",
-    "builtinType": "#B5D6DE",
-    "typeAlias": "#B5D6DE",
-    "trait": "#B5D6DE",
-    "union": "#B5D6DE",
-    "typeParameter": "#C8E0E6",
-    "lifetime": "#C8E0E6",
-    "namespace": "#B0B0B0",
-    "module": "#B0B0B0",
-    "variable": "#E2E2E2",
-    "parameter": "#CFCFCF",
-    "property": "#BDBDBD",
-    "label": "#BDBDBD",
-    "enumMember": "#7CC4D4",
-    "variable.constant": "#7CC4D4",
-    "variable.static.readonly": "#7CC4D4",
-    "property.static.readonly": "#7CC4D4",
-    "customLiteral": "#F0F0F0",
-    "formatSpecifier": "#7CC4D4",
-    "escapeSequence": "#7CC4D4"
-  }
+  "semanticHighlighting": false
 }
