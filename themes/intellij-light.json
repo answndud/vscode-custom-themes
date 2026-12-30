@@ -240,7 +240,8 @@
         "punctuation",
         "meta.brace",
         "meta.template.expression",
-        "meta.embedded"
+        "meta.embedded",
+        "constant.other.caps"
       ],
       "settings": {
         "foreground": "#000000",
@@ -445,12 +446,33 @@
       "name": "Constant fields",
       "scope": [
         "variable.other.enummember",
-        "constant.other.caps",
         "source.java constant.other",
-        "source.java variable.other.constant"
+        "source.java variable.other.constant",
+        "variable.other.constant.property",
+        "variable.other.constant.object.property"
       ],
       "settings": {
         "foreground": "#660E7A",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Java field declarations",
+      "scope": [
+        "meta.class.body.java variable.other.definition.java"
+      ],
+      "settings": {
+        "foreground": "#660E7A",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Java local variables",
+      "scope": [
+        "meta.method.body.java variable.other.definition.java"
+      ],
+      "settings": {
+        "foreground": "#000000",
         "fontStyle": ""
       }
     },
@@ -712,103 +734,5 @@
       }
     }
   ],
-  "semanticHighlighting": true,
-  "semanticTokenColors": {
-    "variable": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "parameter": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "function": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "method": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "class": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "interface": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "enum": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "struct": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "type": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "namespace": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "event": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "method.static": {
-      "foreground": "#000000",
-      "fontStyle": ""
-    },
-    "property": {
-      "foreground": "#660E7A",
-      "fontStyle": ""
-    },
-    "property.static": {
-      "foreground": "#660E7A",
-      "fontStyle": ""
-    },
-    "property.static.readonly": {
-      "foreground": "#660E7A",
-      "fontStyle": ""
-    },
-    "enumMember": {
-      "foreground": "#660E7A",
-      "fontStyle": ""
-    },
-    "typeParameter": {
-      "foreground": "#177C80",
-      "fontStyle": ""
-    },
-    "decorator": {
-      "foreground": "#777700",
-      "fontStyle": ""
-    },
-    "annotation": {
-      "foreground": "#777700",
-      "fontStyle": ""
-    },
-    "keyword": {
-      "foreground": "#000080",
-      "fontStyle": ""
-    },
-    "modifier": {
-      "foreground": "#000080",
-      "fontStyle": ""
-    },
-    "string": {
-      "foreground": "#008000",
-      "fontStyle": ""
-    },
-    "number": {
-      "foreground": "#0000FF",
-      "fontStyle": ""
-    },
-    "comment": {
-      "foreground": "#767676",
-      "fontStyle": ""
-    }
-  }
+  "semanticHighlighting": false
 }
